@@ -1,52 +1,40 @@
-# 🏛️ BCS Interview Questions Bangladesh | বিসিএস ইন্টারভিউ প্রশ্ন
+# BCS Interview Questions Bangladesh — বিসিএস ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Interview%20Questions-green) ![Bangla + English](https://img.shields.io/badge/Language-Bangla%20%2B%20English-blue) ![README Only](https://img.shields.io/badge/Repo-README%20Only-orange) ![No Source Code](https://img.shields.io/badge/Source%20Code-None-red)
+বিসিএস ক্যাডার ভাইভায় **সংবিধান, মুক্তিযুদ্ধ, সাম্প্রতিক বিষয়** আর গ্রামীণ পোস্টিংয়ে সেবার মানসিকতা থেকে প্রশ্ন আসে। এই পেজে **BCS viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**BCS Interview Questions Bangladesh** by **Easy CV BD** helps BCS candidates prepare for viva with sample questions and practical tips in Bangla and English.
+👉 **[লাইভ BCS প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/bcs-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**বিসিএস ইন্টারভিউ প্রশ্ন** — **Easy CV BD**-এর এই গাইড বিসিএস প্রার্থীদের ভাইভার জন্য নমুনা প্রশ্ন ও ব্যবহারিক টিপস বাংলা ও ইংরেজিতে দেয়।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> 📌 **Public demo / SEO guide only.** This repository contains a README only — no main code, no source code, and no copied site code. Sample questions only, not a full question dump.
-> 📌 **শুধু পাবলিক ডেমো / SEO গাইড।** এই রিপোতে শুধু README আছে — কোনো মূল কোড, সোর্স কোড বা সাইটের কপি করা কোড নেই। শুধু নমুনা প্রশ্ন, পুরো প্রশ্নের ডাম্প নয়।
+1. Introduce yourself and your educational background.
+2. Why do you want to join the BCS cadre service?
+3. What do you know about the Constitution of Bangladesh?
+4. How will you serve people in a rural posting?
+5. What are current national development priorities?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Page | Link |
-|---|---|
-| 🏛️ Live BCS Interview Questions | https://easycvbd.com/interview-question-generator/bcs-interview-questions.php |
-| 🎤 All Interview Categories | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Easy CV BD Main Site | https://easycvbd.com/ |
+- **সংবিধান** — মৌলিক অধিকার, রাষ্ট্র পরিচালনার মূলনীতি ও গুরুত্বপূর্ণ অনুচ্ছেদ
+- **মুক্তিযুদ্ধ ও বাংলাদেশের ইতিহাস** — ভাষা আন্দোলন থেকে স্বাধীনতা পর্যন্ত ধারাবাহিক ঘটনা
+- **নিজের বিষয় ও ক্যাডার পছন্দ** — অনার্সের বিষয় এবং পছন্দের ক্যাডার সম্পর্কে স্পষ্ট ধারণা
+- **সাম্প্রতিক ও উন্নয়ন** — জাতীয় অগ্রাধিকার, বাজেট ও আন্তর্জাতিক বিষয়
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Introduce yourself and your educational background. | নিজের ও শিক্ষাগত পটভূমির পরিচয় দিন। |
-| 2 | Why do you want to join the BCS cadre service? | কেন বিসিএস ক্যাডার সার্ভিসে যোগ দিতে চান? |
-| 3 | What do you know about the Constitution of Bangladesh? | বাংলাদেশের সংবিধান সম্পর্কে কী জানেন? |
-| 4 | How will you serve people in a rural posting? | গ্রামীণ পোস্টিংয়ে জনগণকে কীভাবে সেবা দেবেন? |
-| 5 | What are current national development priorities? | বর্তমান জাতীয় উন্নয়ন অগ্রাধিকার কী কী? |
+- সংবিধান, মুক্তিযুদ্ধ ও সাম্প্রতিক বিষয় ভালোভাবে ঝালাই করুন
+- আনুষ্ঠানিক পোশাকে ভদ্রভাবে উত্তর দিন, সব মূল সার্টিফিকেট সঙ্গে নিন
+- না জানলে স্বীকার করুন; অনুমান করে ভুল উত্তর দেবেন না
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise constitution, liberation war, and current affairs. | সংবিধান, মুক্তিযুদ্ধ ও সাম্প্রতিক বিষয় রিভিশন দিন। |
-| Dress formally and answer politely. | আনুষ্ঠানিক পোশাক পরুন ও ভদ্রভাবে উত্তর দিন। |
-| Carry all original certificates. | সব মূল সার্টিফিকেট নিন। |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ BCS category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder — visit the live page above to see the tool. / স্ক্রিনশট প্লেসহোল্ডার — টুলটি দেখতে উপরের লাইভ পেজে যান।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[Government Job CV Format](https://github.com/easycvbd/govt-job-cv-format) দেখে [CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে নিন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-bcs interview questions bangladesh, bcs viva bd, bcs cadre interview, বিসিএস ইন্টারভিউ প্রশ্ন, বিসিএস ভাইভা, Easy CV BD
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | Answer |
-|---|---|
-| Is this free? / এটি কি ফ্রি? | Yes, practice on the live Easy CV BD page. / হ্যাঁ, লাইভ Easy CV BD পেজে অনুশীলন করুন। |
-| Does this repo contain code? / এই রিপোতে কি কোড আছে? | No, README only. / না, শুধু README। |
-| Are these all questions? / এগুলোই কি সব প্রশ্ন? | No, sample questions only; see the live page for more. / না, শুধু নমুনা প্রশ্ন; আরও পেতে লাইভ পেজ দেখুন। |
+*Easy CV BD — BCS interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
